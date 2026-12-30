@@ -1,24 +1,25 @@
-# Stefano Lewis
+<img src="https://raw.githubusercontent.com/stefano-lewis/stefano-lewis/main/assets/header.svg" width="100%" alt="Stefano Lewis — Business Analytics · Commercial Intelligence · Retail">
 
-**Inteligencia comercial · Business Analytics · Retail**  
-Lima, Perú &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/stefano-lewis) &nbsp; · &nbsp; [Repositorios](https://github.com/stefano-lewis?tab=repositories)
+<p align="center">
+  <strong>Lima, Peru</strong> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/stefano-lewis">LinkedIn</a>
+</p>
 
-Soy practicante de Inteligencia Comercial en **Renzo Costa** y estudiante de Ingeniería Industrial en la **Universidad de Lima**. En Ripley coordiné promotores en el piso de venta. Hoy analizo ventas, margen e inventarios para entender por qué cambia el desempeño de una tienda y qué decisión conviene tomar.
+## About me
 
-## ¿Qué cupón conviene probar en tiendas?
+I'm a **Commercial Intelligence Intern at Renzo Costa** and an **Industrial Engineering student at Universidad de Lima**, with a focus on Business Analytics.
 
-[**Ver el caso completo**](https://github.com/stefano-lewis/stefano-lewis/tree/main/retail-promo-lab) &nbsp; · &nbsp; [SQL](https://github.com/stefano-lewis/stefano-lewis/blob/main/retail-promo-lab/metricas.sql) &nbsp; · &nbsp; [Python](https://github.com/stefano-lewis/stefano-lewis/blob/main/retail-promo-lab/analizar.py) &nbsp; · &nbsp; [Resultados](https://github.com/stefano-lewis/stefano-lewis/blob/main/retail-promo-lab/resultados.csv)
+I started on the sales floor at Ripley, coordinating a team of electronics sales promoters. Today, I build Power BI reports and automate sales tracking. My favorite part of the work is figuring out what changed in a store and what the team can do about it.
 
-En una simulación con **30 000 visitas**, el cupón de S/ 30 consiguió la mayor conversión (26,85 %). Sin embargo, el cupón de S/ 15 generó **S/ 1,80 más de margen por visita** frente al grupo sin oferta. Elegiría este último cupón para un piloto y mediría si la mejora se mantiene después de devoluciones y costos de campaña.
+## What I work on
 
-![Margen adicional por visita frente al grupo sin cupón en una simulación de retail](https://raw.githubusercontent.com/stefano-lewis/stefano-lewis/main/retail-promo-lab/margen.png)
+| Focus | Questions I explore |
+| :--- | :--- |
+| **Store performance** | Did sales change because of transaction volume, basket size, or pricing? |
+| **Inventory planning** | Which stores are likely to run out of stock while others have a surplus? |
+| **Reporting automation** | Which recurring checks can we automate so store managers can focus on exceptions? |
 
-## Cómo trabajo
+## Toolkit
 
-| Pregunta de negocio | Enfoque | Herramientas |
-|:---|:---|:---|
-| ¿Por qué cayó la venta de una tienda? | Descompongo la variación en tickets, unidades por ticket y precio medio. | Power BI, DAX, Power Query |
-| ¿Dónde conviene reponer primero? | Comparo cobertura, velocidad de venta y disponibilidad por tienda. | SQL, Excel |
-| ¿Qué tareas requieren seguimiento? | Automatizo la consolidación de respuestas y la identificación de pendientes. | Power Automate, Excel |
-
-También me interesa aplicar la **investigación de operaciones** a la distribución de inventario entre tiendas. En la universidad he trabajado con modelos de transporte y transbordo en Gurobi.
+**Business intelligence** &nbsp; · &nbsp; Power BI, DAX, Power Query, Excel  
+**Data analysis & optimization** &nbsp; · &nbsp; SQL, Python, Gurobi  
+**Workflow automation** &nbsp; · &nbsp; Power Automate, Microsoft Forms, SharePoint
