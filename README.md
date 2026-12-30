@@ -1,25 +1,23 @@
 <img src="https://raw.githubusercontent.com/stefano-lewis/stefano-lewis/main/assets/header.svg" width="100%" alt="Stefano Lewis — Business Analytics · Commercial Intelligence · Retail">
 
-<p align="center">
-  <strong>Lima, Peru</strong> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/stefano-lewis">LinkedIn</a>
-</p>
+<p align="center">Lima, Peru &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/stefano-lewis"><strong>Connect on LinkedIn ↗</strong></a></p>
 
-## About me
+## From the sales floor to analytics
 
-I'm a **Commercial Intelligence Intern at Renzo Costa** and an **Industrial Engineering student at Universidad de Lima**, with a focus on Business Analytics.
+I'm a **Commercial Intelligence Intern at Renzo Costa** and an **Industrial Engineering student at Universidad de Lima** with a focus on Business Analytics.
 
-I started on the sales floor at Ripley, coordinating a team of electronics sales promoters. Today, I build Power BI reports and automate sales tracking. My favorite part of the work is figuring out what changed in a store and what the team can do about it.
+I got my start in electronics retail with Samsung and later coordinated sales promoters at Ripley. Working on the sales floor taught me to ask a simple question whenever sales dip: **Did demand fall, or did we run out of what people wanted?**
 
-## What I work on
+Today, I build Power BI dashboards and automate reporting to help retail teams investigate changes in sales, margins and inventory.
 
-| Focus | Questions I explore |
-| :--- | :--- |
-| **Store performance** | Did sales change because of transaction volume, basket size, or pricing? |
-| **Inventory planning** | Which stores are likely to run out of stock while others have a surplus? |
-| **Reporting automation** | Which recurring checks can we automate so store managers can focus on exceptions? |
+## How I approach retail decisions
 
-## Toolkit
+- **Store performance** — I break down changes in sales by transaction count, units per transaction and average selling price.
+- **Inventory planning** — I compare sales velocity and stock coverage across stores to spot potential shortages and surpluses.
+- **Automation** — I use Power Query and Power Automate to bring store updates together for daily reporting.
 
-**Business intelligence** &nbsp; · &nbsp; Power BI, DAX, Power Query, Excel  
-**Data analysis & optimization** &nbsp; · &nbsp; SQL, Python, Gurobi  
-**Workflow automation** &nbsp; · &nbsp; Power Automate, Microsoft Forms, SharePoint
+## Tools I use
+
+<img src="https://raw.githubusercontent.com/stefano-lewis/stefano-lewis/main/assets/skills.svg" width="100%" alt="Reporting: Power BI, DAX and Excel. Analysis: SQL, Python and Gurobi. Automation: Power Automate and SharePoint.">
+
+**Currently exploring** &nbsp; How optimization models can help retailers decide when to transfer stock between stores.
